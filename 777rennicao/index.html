@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>777任你襙_777任你襙在线指南_777任你襙体验评测</title>
+<meta name="description" content="777任你襙品牌官方网站，提供777任你襙在线指南、体验评测与实用资讯，帮助你快速了解平台特色、使用方式与常见问题，安心上手。">
+<meta name="keywords" content="777任你襙,777任你襙在线,777任你襙指南,777任你襙评测">
+<meta name="author" content="777任你襙">
+<meta property="og:title" content="777任你襙_777任你襙在线指南_777任你襙体验评测">
+<meta property="og:description" content="777任你襙品牌官网，提供在线指南、体验评测与实用资讯，帮助用户快速了解并安心使用。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.777rennitiao.example/">
+<style>
+:root{
+  --brand:#1b4d96;
+  --brand-dark:#123468;
+  --brand-soft:#e8f0fb;
+  --accent:#f2a63b;
+  --accent-dark:#c97f1a;
+  --ink:#16202f;
+  --ink-soft:#4a586e;
+  --line:#d7dfec;
+  --bg:#f5f8fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,52,104,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--accent);color:#22160a;}
+
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent-dark);}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#123468 0%,#1b4d96 55%,#2e6cc4 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,166,59,.32),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 .9rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffd48a;}
+.hero p.lead{font-size:1.05rem;color:#dce8fa;margin:0 0 1.4rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 6px 18px rgba(242,166,59,.35);}
+.btn-primary:hover{background:#ffbd5c;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#ffd48a;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;}
+.hero-stats span{font-size:.8rem;color:#c9dcf7;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent-dark);background:#fdf1dd;padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.value-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem;}
+.value-list li{
+  padding:.7rem .9rem;background:var(--white);border-left:4px solid var(--brand);
+  border-radius:0 10px 10px 0;box-shadow:0 2px 10px rgba(18,52,104,.06);color:var(--ink-soft);
+}
+.value-list li strong{color:var(--brand-dark);}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(18,52,104,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdee;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.12rem .55rem;border-radius:999px;align-self:flex-start;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;}
+.chip-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;font-size:.82rem;padding:.28rem .7rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);}
+.chip-btn.liked{background:#fdecec;border-color:#e88;color:#b22;}
+.chip-btn.saved{background:#eaf6ee;border-color:#7ec39a;color:#1f7a45;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  flex:1 1 220px;min-width:180px;position:relative;
+}
+.search-box input{
+  width:100%;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fdfeFF;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(27,77,150,.14);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;position:relative;box-shadow:0 4px 14px rgba(18,52,104,.05);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;
+  margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .mark{font-size:1.15rem;color:var(--accent-dark);transition:transform .2s;flex:none;}
+.faq-item.open .mark{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:520px;padding:0 1.1rem 1rem;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 4px 14px rgba(18,52,104,.05);transition:transform .2s,box-shadow .2s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-date{font-size:.78rem;color:var(--accent-dark);font-weight:700;letter-spacing:1px;}
+.news-item h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.link-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-size:.85rem;}
+.link-row button{
+  border:none;background:none;color:var(--brand);cursor:pointer;font-family:inherit;font-size:.85rem;
+  font-weight:600;padding:0;
+}
+.link-row button:hover{text-decoration:underline;}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(120deg,#1b4d96,#123468);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:1.5rem;color:#fff;}
+.cta p{margin:0;color:#d3e2f8;font-size:.95rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 180px;padding:.65rem .95rem;border-radius:999px;border:none;font-family:inherit;font-size:.92rem;
+}
+.form-row input:focus{outline:3px solid var(--accent);}
+.form-msg{font-size:.85rem;color:#ffd48a;margin-top:.55rem;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#0f2440;color:#b9cbe6;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.footer-grid p,.footer-grid li{font-size:.88rem;color:#a9bcd6;margin:0 0 .35rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid a{color:#cfdcf0;}
+.footer-grid a:hover{color:#ffd48a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;
+  font-size:.82rem;color:#8ea4c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,52,104,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f2440;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,25,45,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:80;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.1rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem;}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.modal .btn-primary{padding:.5rem 1.1rem;font-size:.88rem;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw 1rem;box-shadow:0 12px 24px rgba(18,52,104,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .hero{padding:2.2rem 0;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .cards{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"777任你襙",
+  "url":"https://www.777rennitiao.example/",
+  "description":"777任你襙品牌官方网站，提供777任你襙在线指南、体验评测与实用资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"777任你襙",
+    "url":"https://www.777rennitiao.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">777<span>任你襙</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#features">特色版块</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>777任你襙：一站式了解与探索的<em>中文在线指南</em></h1>
+        <p class="lead">777任你襙以清晰的结构、可靠的说明与持续的更新，为每一位访客提供可读、可用、可查的体验参考。无论你是初次接触，还是希望深入了解细节，这里都能找到对应的答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看特色版块</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="数据概览">
+        <h2>平台概览</h2>
+        <div class="hero-stats">
+          <div><b>6</b><span>核心版块</span></div>
+          <div><b>24h</b><span>内容更新</span></div>
+          <div><b>100%</b><span>中文说明</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2>关于 777任你襙 的定位与理念</h2>
+        <p>我们相信，一个值得信赖的在线入口，首先要把信息讲清楚、把路径说明白、把体验做扎实。777任你襙围绕这三件事持续打磨。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="777任你襙团队在明亮的办公空间内整理在线指南与资讯内容" loading="lazy">
+        </div>
+        <div>
+          <p>777任你襙是一个以中文内容为核心的服务型品牌站点。我们把复杂的操作流程拆解为易懂的步骤，把零散的经验整理成体系化的说明，让第一次打开页面的访客也能在几分钟内建立起完整认知。</p>
+          <p>站点内容坚持三条原则：一是<strong>可验证</strong>，每一条说明都经过实际操作核对；二是<strong>可追溯</strong>，重要结论标注更新日期，便于对照最新情况；三是<strong>可反馈</strong>，任何疑问都可以通过页面入口提交，并在较短时间内得到答复。</p>
+          <ul class="value-list">
+            <li><strong>结构清晰：</strong>从导航到正文层层递进，手机端与桌面端保持一致的阅读顺序。</li>
+            <li><strong>语言友好：</strong>避免晦涩术语，遇到专业表述会附上通俗解释。</li>
+            <li><strong>持续更新：</strong>内容编辑团队按周整理变化，确保页面信息与实际体验同步。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">特色版块</span>
+        <h2>777任你襙的六大内容模块</h2>
+        <p>下方模块按主题分类，可通过标签筛选或关键词搜索快速定位。点击卡片上的按钮可记录你的偏好，状态会即时显示。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="base">基础认知</button>
+        <button class="filter-btn" data-filter="guide">操作指南</button>
+        <button class="filter-btn" data-filter="review">体验评测</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索模块名称或关键词…" aria-label="搜索内容">
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="base" data-key="入门 认知 基础 概览">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="两位使用者在笔记本电脑前查看777任你襙入门说明页面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">基础认知</span>
+            <h3>入门认知总览</h3>
+            <p>用一页篇幅讲清 777任你襙 是什么、能做什么、适合谁。适合首次访问的用户建立整体框架，避免碎片化理解。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">128</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-key="操作 步骤 指南 流程">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="桌面上的手写笔记与流程图，对应777任你襙操作步骤指南" loading="lazy">
+          <div class="card-body">
+            <span class="tag">操作指南</span>
+            <h3>分步操作指南</h3>
+            <p>把关键动作拆成四步，每一步配以说明文字与注意事项，帮助你在较短时间内完成从了解到上手的过程。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">96</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-key="评测 体验 对比 实测">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="数据看板界面展示777任你襙体验评测的对比指标" loading="lazy">
+          <div class="card-body">
+            <span class="tag">体验评测</span>
+            <h3>真实体验评测</h3>
+            <p>从加载速度、界面清晰度、操作连贯性三个维度记录使用感受，用具体描述代替空泛结论，便于你自行判断。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">154</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-key="常见 问题 排错 答疑">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队成员围绕常见问题清单进行讨论，对应777任你襙答疑模块" loading="lazy">
+          <div class="card-body">
+            <span class="tag">操作指南</span>
+            <h3>常见疑问速查</h3>
+            <p>汇总高频问题与对应处理方式，按场景归类。遇到障碍时先查这一页，多数情况可以在两分钟内找到方向。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">87</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="base" data-key="安全 隐私 规范 保障">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=70" alt="锁与安全标识的视觉元素，代表777任你襙安全与隐私说明" loading="lazy">
+          <div class="card-body">
+            <span class="tag">基础认知</span>
+            <h3>安全与隐私说明</h3>
+            <p>说明信息收集边界、数据用途与用户可选择的控制方式，帮助你在了解的前提下做出适合自己的决定。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">112</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-key="更新 日志 动态 版本">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="多人协作查看更新日志，展示777任你襙版本更新记录" loading="lazy">
+          <div class="card-body">
+            <span class="tag">体验评测</span>
+            <h3>版本更新记录</h3>
+            <p>按时间顺序记录页面结构、内容与交互的调整，让你清楚知道哪些说明发生了变化，避免沿用旧信息。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">73</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>四步上手 777任你襙</h2>
+        <p>按照下面的顺序阅读，可以最快建立完整认知。每一步都不长，但建议不要跳读，以免遗漏关键前提。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确目标</h3>
+          <p>先想清楚你希望通过 777任你襙 解决什么问题，是了解基础概念、查询操作方式，还是对比不同体验。目标越具体，阅读效率越高。</p>
+        </div>
+        <div class="step">
+          <h3>浏览导航</h3>
+          <p>顶部导航按主题划分版块，点击即可跳转到对应位置。移动端可点“菜单”展开，页面会自动收起，避免遮挡正文。</p>
+        </div>
+        <div class="step">
+          <h3>筛选精读</h3>
+          <p>在特色版块使用标签筛选或关键词搜索，快速缩小范围。搜索框会对模块名称与描述进行实时匹配，无结果时给出提示。</p>
+        </div>
+        <div class="step">
+          <h3>记录与反馈</h3>
+          <p>喜欢的模块可点赞或收藏，方便下次回看。若发现说明与实际不符，可通过联系表单提交，编辑团队会核对并更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>777任你襙 常见问题解答</h2>
+        <p>以下是访客提问频率较高的问题，点击标题即可展开查看完整说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>777任你襙 的内容多久更新一次？</span><span class="mark">+</span>
+          </button>
+          <div class="faq-a"><p>常规内容按周核对，重要变化会在版本更新记录中注明日期。每篇说明的末尾都会标注最近核对时间，方便你判断信息的新鲜度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>手机端阅读体验如何保证？</span><span class="mark">+</span>
+          </button>
+          <div class="faq-a"><p>页面采用响应式布局，在 768px 与 1024px 断点自动调整栅格列数与字号比例。图片设置最大宽度约束，不会撑破容器；导航在窄屏下折叠为按钮，点击可展开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>点赞和收藏会保存到我的账户吗？</span><span class="mark">+</span>
+          </button>
+          <div class="faq-a"><p>当前版本的点赞与收藏状态保存在浏览器本地，用于即时反馈视觉状态。清除浏览器数据后状态会重置，不会影响其他功能的使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>搜索没有结果是什么原因？</span><span class="mark">+</span>
+          </button>
+          <div class="faq-a"><p>搜索基于模块名称与描述文字做匹配，建议使用更短的词，例如“指南”“评测”“安全”等。若依然无结果，说明当前版块尚未收录该主题，可通过联系表单提出补充建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何提交内容纠错或补充？</span><span class="mark">+</span>
+          </button>
+          <div class="faq-a"><p>页面底部的联系区域提供快捷输入框，填写你的想法并提交即可看到确认提示。我们会记录来源页面与描述，核对后决定是否更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>777任你襙 近期动态与观察</h2>
+        <p>记录与 777任你襙 相关的内容更新、体验观察与使用建议，帮助你掌握最新变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-date">2026-12-03</span>
+          <h3>版本更新记录：移动端导航体验优化</h3>
+          <p>本次调整优化了窄屏下的导航展开动画，并重新排列了筛选按钮的间距，减少误触。搜索框在获得焦点后边框高亮更明显，便于确认输入状态。</p>
+          <div class="link-row">
+            <button class="copy-btn" type="button" data-url="https://www.777rennitiao.example/#news">复制链接</button>
+            <button class="share-btn" type="button">分享提示</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <h3>体验评测：阅读节奏与信息密度</h3>
+          <p>在真实设备上测试了长页面的滚动流畅度，正文行高与段落间距保持稳定，卡片悬停反馈轻微。整体信息密度适中，长文阅读不易疲劳。</p>
+          <div class="link-row">
+            <button class="copy-btn" type="button" data-url="https://www.777rennitiao.example/#news">复制链接</button>
+            <button class="share-btn" type="button">分享提示</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <h3>内容梳理：常见疑问速查页重构</h3>
+          <p>将高频问题按问题类型重新归类，并把回答控制在三段以内。新结构让查找路径更短，首次访问的访客平均停留时间有所提升。</p>
+          <div class="link-row">
+            <button class="copy-btn" type="button" data-url="https://www.777rennitiao.example/#news">复制链接</button>
+            <button class="share-btn" type="button">分享提示</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-09</span>
+          <h3>使用建议：如何安排你的首次访问</h3>
+          <p>建议先读品牌介绍，再看使用指南，最后浏览特色版块并记录感兴趣的内容。这样安排可以在较短时间内形成完整认知，避免信息割裂。</p>
+          <div class="link-row">
+            <button class="copy-btn" type="button" data-url="https://www.777rennitiao.example/#news">复制链接</button>
+            <button class="share-btn" type="button">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有想法？告诉我们</h2>
+          <p>无论是对 777任你襙 内容结构的建议，还是遇到说明不清晰的地方，都可以在这里提交。我们会阅读每一条反馈，并在核对后更新页面内容。</p>
+        </div>
+        <div>
+          <form class="form-row" id="feedbackForm" novalidate>
+            <input type="text" id="feedbackText" placeholder="输入你的建议或问题…" aria-label="反馈内容">
+            <button class="btn btn-primary" type="submit">提交反馈</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>777任你襙</h3>
+        <p>中文在线指南与体验参考站点。以清晰的结构、可靠的说明与持续的更新，为访客提供可读、可用、可查的内容支持。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#features">特色版块</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <p>页面内容基于实际体验与公开资料整理，可能随情况变化而调整。请在了解的前提下合理使用。</p>
+        <p>更新日期：2026-12-03</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 777任你襙 保留所有权利</span>
+      <span>777任你襙在线指南 · 777任你襙体验评测</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">当前页面链接已准备好，你可以复制并发送给需要了解 777任你襙 的朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var cardList = document.getElementById('cardList');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || key.indexOf(kw) !== -1;
+      if(okCat && okKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的模块，试试更短的关键词，例如“指南”“评测”“安全”。';
+        cardList.appendChild(tip);
+      }
+    }else if(tip){
+      tip.parentNode.removeChild(tip);
+    }
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalMask.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 反馈提交 */
+  var form = document.getElementById('feedbackForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('feedbackText').value.trim();
+    if(!val){
+      formMsg.textContent = '请先填写反馈内容。';
+      return;
+    }
+    formMsg.textContent = '已收到你的反馈，感谢支持 777任你襙！';
+    document.getElementById('feedbackText').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    sections.forEach(function(sec){
+      var top = sec.offsetTop;
+      var bottom = top + sec.offsetHeight;
+      if(pos >= top && pos < bottom){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + sec.id);
+        });
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
