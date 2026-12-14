@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱碰碰_爱碰碰轻社交平台_爱碰碰兴趣同城活动</title>
+<meta name="description" content="爱碰碰是专注兴趣碰面的轻社交平台，提供同城活动、兴趣小组、线下约伴与安全提示，让每一次碰面都轻松可信。">
+<meta name="keywords" content="爱碰碰,同城活动,兴趣社交,约伴,线下碰面">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.aipengpeng.example/">
+<meta property="og:title" content="爱碰碰_爱碰碰轻社交平台_爱碰碰兴趣同城活动">
+<meta property="og:description" content="爱碰碰是专注兴趣碰面的轻社交平台，提供同城活动、兴趣小组、线下约伴与安全提示，让每一次碰面都轻松可信。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff5a5f;
+  --brand-deep:#e0404a;
+  --brand-soft:#ffe9ea;
+  --accent:#2bb3a3;
+  --accent-soft:#e2f6f3;
+  --ink:#1c2331;
+  --ink-2:#465066;
+  --muted:#7b8499;
+  --line:#e6e9f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,35,49,.08);
+  --shadow-lg:0 18px 48px rgba(28,35,49,.16);
+  --wrap:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+.wrap{width:min(100% - 2.4rem,var(--wrap));margin-inline:auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+  flex:none;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.nav-main{margin-left:auto;}
+.nav-list{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-list a:active{transform:scale(.96);}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:12px;font-size:1.1rem;
+}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .4rem .28rem .8rem;
+}
+.search-mini input{
+  border:0;background:transparent;outline:none;width:9.5rem;
+  font-size:.9rem;color:var(--ink);
+}
+.search-mini button{
+  border:0;background:var(--brand);color:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.85rem;
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -10%,var(--brand-soft) 0%,transparent 62%),
+    radial-gradient(760px 420px at 4% 110%,var(--accent-soft) 0%,transparent 60%),
+    #fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--brand-deep);
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.4rem + 2.6vw,3.1rem);
+  line-height:1.24;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  border-bottom:.28rem solid var(--brand-soft);
+}
+.hero p.lead{
+  color:var(--ink-2);font-size:clamp(1rem,.95rem + .3vw,1.12rem);
+  margin:0 0 1.4rem;max-width:46ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(255,90,95,.3);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;bottom:-1rem;left:-.6rem;background:#fff;
+  border-radius:14px;box-shadow:var(--shadow);padding:.7rem 1rem;
+  display:flex;align-items:center;gap:.6rem;font-size:.88rem;
+}
+.hero-badge b{color:var(--brand);font-size:1.05rem;}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem;margin-top:2rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.hero-stats div{font-size:.88rem;color:var(--muted);}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--ink);font-weight:800;}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:64ch;margin-bottom:2rem;}
+.sec-head h2{
+  font-size:clamp(1.45rem,1.2rem + 1.2vw,2.1rem);
+  margin:0 0 .6rem;letter-spacing:-.01em;
+}
+.sec-head p{color:var(--ink-2);margin:0;}
+.sec-tag{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.4rem;
+}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#dfe4ee;}
+.card .ic{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;font-weight:800;
+  margin-bottom:.8rem;
+}
+.card h3{margin:0 0 .5rem;font-size:1.08rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-info{font-size:.86rem;color:var(--muted);margin-left:auto;}
+
+/* activity cards */
+.act-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.act:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.act img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.act-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.act-body h3{margin:0;font-size:1.02rem;}
+.act-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap;}
+.act-body p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.act-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.85rem;
+  color:var(--ink-2);transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.85rem;color:var(--ink-2);transition:all .18s;
+}
+.save-btn:hover{border-color:var(--accent);color:var(--accent);}
+.save-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#1a8a7d;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.checklist li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.95rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;background:var(--accent-soft);
+  color:#1a8a7d;font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* timeline / news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:box-shadow .22s,transform .22s;}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.news h3{margin:0;font-size:1rem;}
+.news p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.copy-link{
+  align-self:flex-start;margin-top:.4rem;border:1px dashed var(--line);
+  background:transparent;border-radius:999px;padding:.24rem .8rem;font-size:.82rem;color:var(--muted);
+  transition:all .18s;
+}
+.copy-link:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.2rem;font-weight:600;font-size:1rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .sign{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .2s;}
+.faq-item[open] .faq-q .sign{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,#1c2331,#2b3548 55%,#3a2a3d);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);margin:0 0 .7rem;}
+.cta-band p{color:#c7cedd;margin:0 0 1.3rem;}
+.cta-band .btn-primary{box-shadow:none;}
+.cta-panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1.3rem;}
+.cta-panel ul{margin:0;padding-left:1.1rem;color:#dfe4ee;font-size:.92rem;display:grid;gap:.45rem;}
+
+/* footer */
+.site-footer{background:#151b27;color:#aab3c5;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#7d879b;
+}
+.footer-brand p{font-size:.9rem;max-width:36ch;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;box-shadow:var(--shadow-lg);
+  display:none;place-items:center;font-size:1rem;z-index:60;
+}
+.to-top.show{display:grid;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{min-height:60px;}
+  .menu-toggle{display:grid;place-items:center;}
+  .nav-main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1.2rem 1rem;margin-left:0;
+  }
+  .nav-main.open{display:block;}
+  .nav-list{flex-direction:column;gap:.1rem;}
+  .nav-list a{padding:.7rem .5rem;}
+  .search-mini{display:none;}
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .hero-badge{left:auto;right:.6rem;bottom:-.8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .cta-band{gap:1.4rem;}
+  .filter-info{width:100%;margin-left:0;}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.6rem,var(--wrap));}
+  .hero-stats{gap:1rem 1.6rem;}
+  .act-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="爱碰碰首页"><span class="dot" aria-hidden="true"></span>爱碰碰</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMain" aria-label="展开导航">☰</button>
+    <nav class="nav-main" id="navMain" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">关于爱碰碰</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#events">同城活动</a></li>
+        <li><a href="#safety">安全与礼仪</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-mini" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜活动、兴趣、城市" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻社交 · 兴趣碰面 · 同城出发</span>
+        <h1 id="heroTitle">爱碰碰，让兴趣成为<em>碰面</em>的理由</h1>
+        <p class="lead">爱碰碰把“想认识同好”变成“这周末就出发”。在这里，你可以带着一项具体的兴趣发约：徒步、摄影、咖啡、桌游、羽毛球、手作、读书，也能顺手找到同城已经组织好的小规模活动，聊得投缘就碰个面，不必寒暄，不必社交负担。</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">浏览同城活动</a>
+          <a href="#features" class="btn btn-ghost">了解爱碰碰怎么用</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong>已上线城市</div>
+          <div><strong>12,600</strong>每周新增兴趣约伴</div>
+          <div><strong>4.8</strong>活动平均评分</div>
+          <div><strong>86%</strong>愿意再次碰面</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1100&q=70" alt="几位年轻人在户外草地上围坐交流，准备参加爱碰碰的同城兴趣活动" loading="eager" width="1100" height="825">
+        <div class="hero-badge"><b>本周</b><span>1,240 场小规模碰面正在进行</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <span class="sec-tag">About</span>
+          <h2 id="aboutTitle">关于爱碰碰：以兴趣为入口的同城碰面社区</h2>
+          <p>爱碰碰诞生于一个很朴素的判断：城市里并不缺少人，缺少的是把“共同兴趣”摆到桌面上的一次机会。与其在陌生环境里硬聊，不如先说清自己想做什么，再让合适的人在合适的时间出现。</p>
+        </div>
+        <p>平台围绕“兴趣标签 + 城市位置 + 时间偏好”组织内容，所有约伴都要求写明活动内容、时长、人数上限与费用方式，避免含糊邀约。用户可以按城市、类别、周末或工作日快速筛选，加入前也能查看组织者的历史活跃记录与过往评价。</p>
+        <p>爱碰碰鼓励小规模、低门槛、可完成的碰面：一场两小时的胶片冲洗体验、一次五人羽毛球双打、一回复古市集扫街，都比口号式的社交更容易留住关系。平台不追求规模化的热闹，而是希望每一次点击“参加”，都对应一次真实、可复述的经历。</p>
+        <ul class="checklist">
+          <li>兴趣写进标题，约伴意图一眼可见，减少无效寒暄</li>
+          <li>人数上限与费用方式必须填写，报名即认可规则</li>
+          <li>活动完成后开放双向评价，口碑沉淀在个人主页</li>
+          <li>支持按城市、类别、时间筛选，快速锁定可参与的碰面</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=70" alt="爱碰碰用户在城市街头用相机记录市集，准备与兴趣小组碰面" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Features</span>
+        <h2 id="featuresTitle">爱碰碰的四个核心功能</h2>
+        <p>从发出邀请到活动结束，爱碰碰把每一个容易踩坑的环节都做成了明确的操作步骤，让组织者和参与者都心里有数。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">碰</div>
+          <h3>发起碰面邀约</h3>
+          <p>选择兴趣标签、城市与时间窗口，填写人数上限和费用说明，即可发布一场可执行的碰面。系统会优先推送给附近有同类兴趣的用户，减少无效曝光。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">筛</div>
+          <h3>多维活动筛选</h3>
+          <p>按类别、城市、周末或工作日一键筛选，列表实时给出结果数量。想找“晚上七点后”“五人以内”“免费”的活动，也能在同一处完成。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">评</div>
+          <h3>双向信用评价</h3>
+          <p>活动结束后，组织者与参与者互相评价，内容聚焦是否准时、是否按约定完成活动。评价展示在主页，帮助你更快判断该不该报名。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">约</div>
+          <h3>群内行程同步</h3>
+          <p>报名成功后自动进入活动群，集合地点、交通提醒与携带物品清单一并同步，临时变更也会推送到所有参与者，避免有人白跑一趟。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">藏</div>
+          <h3>收藏与回访提醒</h3>
+          <p>遇到感兴趣但时间不合适的人，先收藏起来。临近开始前，爱碰碰会提醒你回访，让那些“下次一定”的碰面有机会真正发生。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">护</div>
+          <h3>安全与举报通道</h3>
+          <p>公共场合优先、首次见面建议结伴、任何骚扰行为一键举报。平台在核实后会对账号做出限制处理，保护同城碰面的基本秩序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Events</span>
+        <h2 id="eventsTitle">本周推荐的爱碰碰同城活动</h2>
+        <p>下面这些活动由用户发起，规模多在 3 至 12 人，费用与人数上限全部公开。点击标签筛选，或使用搜索框查找你所在城市的兴趣碰面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="活动标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">户外徒步</button>
+        <button class="chip" data-filter="photo" aria-pressed="false">摄影扫街</button>
+        <button class="chip" data-filter="board" aria-pressed="false">桌游读书</button>
+        <button class="chip" data-filter="sport" aria-pressed="false">运动球类</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">手作咖啡</button>
+        <span class="filter-info" id="filterInfo" aria-live="polite">共 6 场活动</span>
+      </div>
+
+      <div class="act-grid" id="actGrid">
+        <article class="act" data-cat="outdoor" data-title="城市绿道清晨徒步">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=70" alt="爱碰碰户外小组在清晨的城市绿道徒步" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>城市绿道清晨徒步</h3>
+            <div class="act-meta"><span>杭州 · 周六 7:00</span><span>上限 10 人</span><span>免费</span></div>
+            <p>8 公里轻松路线，配速可聊，沿途经过两处观景平台。适合第一次参加爱碰碰户外碰面的朋友。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="128">♥ 128</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act" data-cat="photo" data-title="老街胶片摄影扫街">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=700&q=70" alt="摄影同好手持相机在老街拍摄，参加爱碰碰摄影扫街活动" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>老街胶片摄影扫街</h3>
+            <div class="act-meta"><span>成都 · 周日 15:00</span><span>上限 8 人</span><span>AA</span></div>
+            <p>两小时扫街加一次冲洗分享，手机与胶片机都欢迎。结束后在街角咖啡店做十分钟作品互评。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="96">♥ 96</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act" data-cat="board" data-title="周五桌游开放局">
+          <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=700&q=70" alt="几位玩家围坐桌前进行桌游对局，参加爱碰碰桌游开放局" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>周五桌游开放局</h3>
+            <div class="act-meta"><span>上海 · 周五 19:30</span><span>上限 12 人</span><span>场地费分摊</span></div>
+            <p>轻策与聚会对局为主，规则讲解不超十分钟。可以只来一局，也欢迎坐到散场。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="214">♥ 214</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act" data-cat="sport" data-title="羽毛球双打约伴">
+          <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=700&q=70" alt="球友在室内羽毛球馆双打对抗，参加爱碰碰运动约伴" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>羽毛球双打约伴</h3>
+            <div class="act-meta"><span>深圳 · 周三 20:00</span><span>上限 8 人</span><span>场地 AA</span></div>
+            <p>中级水平优先，两小时三块场地轮转。请在报名备注里写明球龄，方便组织者分组。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="152">♥ 152</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act" data-cat="craft" data-title="手冲咖啡体验碰面">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="爱碰碰咖啡手作活动中，参与者正在体验手冲咖啡" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>手冲咖啡体验碰面</h3>
+            <div class="act-meta"><span>北京 · 周六 14:00</span><span>上限 6 人</span><span>材料费</span></div>
+            <p>从研磨刻度到闷蒸时间，一小时上手三款豆子。适合零基础，也欢迎自带器具来交流。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="87">♥ 87</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act" data-cat="board" data-title="城市书店共读一小时">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="读者在书店安静共读，参加爱碰碰读书碰面活动" loading="lazy" width="700" height="440">
+          <div class="act-body">
+            <h3>城市书店共读一小时</h3>
+            <div class="act-meta"><span>南京 · 周日 10:30</span><span>上限 9 人</span><span>免费</span></div>
+            <p>带一本正在读的书，安静读四十分钟，再用二十分钟交换一句读后感，节奏轻、无压力。</p>
+            <div class="act-foot">
+              <button class="like-btn" aria-pressed="false" data-count="63">♥ 63</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;margin-top:1.4rem;color:var(--muted);">没有匹配的活动，换个标签或关键词试试看。</p>
+    </div>
+  </section>
+
+  <!-- Safety -->
+  <section id="safety" aria-labelledby="safetyTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" alt="爱碰碰活动现场两位参与者握手确认碰面安排，体现安全与礼仪" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <div class="sec-head">
+          <span class="sec-tag">Safety</span>
+          <h2 id="safetyTitle">安全与礼仪：爱碰碰碰面的基本约定</h2>
+          <p>爱碰碰相信，轻松的社交建立在明确的边界之上。每一条约定都不复杂，但需要双方在报名那一刻就默认接受。</p>
+        </div>
+        <ul class="checklist">
+          <li>首次见面优先选择公共场合，白天与人流密集区域更佳</li>
+          <li>组织者需在报名页面写明集合点与预计结束时间</li>
+          <li>涉及费用的活动提前说明支付方式，避免现场争论</li>
+          <li>不拍照、不录音、不公开对方信息，除非事先得到同意</li>
+          <li>遇骚扰或爽约，可在活动页一键举报并提交聊天记录</li>
+          <li>未成年人账号不开放线下活动报名，请遵守平台规则</li>
+        </ul>
+        <p style="margin-top:1rem;color:var(--ink-2);font-size:.94rem;">爱碰碰的客服团队在工作日 9:00 至 22:00 处理举报与纠纷，核实后会同步处理结果，并对多次违规账号限制发布与报名权限。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News</span>
+        <h2 id="newsTitle">爱碰碰动态与同城碰面观察</h2>
+        <p>平台公告、活动数据与用户故事，帮助你了解爱碰碰正在发生什么。每条内容都提供复制链接，方便分享给同城的朋友。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>爱碰碰冬季户外活动上线安全提示</h3>
+          <p>针对低温天气，平台在徒步与骑行类活动中新增装备清单提醒，参与者报名时需勾选已了解天气与路面情况，组织者将收到同一份提示。</p>
+          <button class="copy-link" type="button" data-copy="爱碰碰冬季户外活动上线安全提示">复制链接</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>手作与咖啡类碰面增长明显</h3>
+          <p>最近四周，爱碰碰平台上的手作与咖啡体验类活动报名量环比上升三成，时长多在两小时以内，参与者更偏好六人以内的小组形式。</p>
+          <button class="copy-link" type="button" data-copy="手作与咖啡类碰面增长明显">复制链接</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>双向评价体系更新，聚焦履约行为</h3>
+          <p>新版评价聚焦准时到场、按约定完成活动、沟通是否顺畅三项，评价维度收敛后，用户在筛选爱碰碰活动时能更快判断组织者是否可靠。</p>
+          <button class="copy-link" type="button" data-copy="双向评价体系更新，聚焦履约行为">复制链接</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>用户故事：一场摄影扫街带来的固定小团</h3>
+          <p>成都一位用户在爱碰碰发起老街扫街，最初只有四人参加，三个月后固定为每周日下午的八人小团，成员来自设计、教育与企业行政等不同领域。</p>
+          <button class="copy-link" type="button" data-copy="一场摄影扫街带来的固定小团">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于爱碰碰的常见问题</h2>
+        <p>第一次使用爱碰碰的用户最关心的问题，都在这里一次性说明白。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">爱碰碰和普通聊天软件里的约伴有什么不同？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">爱碰碰把活动信息结构化，兴趣类别、城市、时间、人数上限和费用方式都有固定字段，报名前就能看清。活动结束后有双向评价，口碑可回溯，比群聊里临时拼人更可靠。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">参加活动需要付费吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">平台浏览、搜索、收藏和报名均不额外收费。活动本身可能涉及场地费、材料费等，组织者必须在活动页面写明金额与支付方式，未在页面说明的费用你可以拒绝支付并向平台反馈。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如何避免遇到不靠谱的组织者？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">建议查看组织者的历史活动数、近三十天的评价与响应速度，优先选择人数上限明确、集合地点具体、费用说明清晰的活动。若对方反复更改时间或要求站外交易，请谨慎参与。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">临时有事去不了，怎么处理？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">在活动开始前两小时内可以取消报名，名额会自动释放给候补用户。频繁无理由爽约会记录在你的评价里，影响后续报名通过率，建议提前一天告知组织者。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">爱碰碰支持哪些城市的活动？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">目前覆盖 320 多个城市，一二线城市的户外、摄影、桌游与运动类活动最为活跃。若你所在城市活动较少，可以自己发起一场小规模碰面，系统会把邀约推送给附近有同类兴趣的用户。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把下一个周末交给一次真实碰面</h2>
+          <p>带上一项你真正喜欢的兴趣，发起或加入一场爱碰碰同城活动。小规模、说清规则、互相负责，就是最舒服的社交方式。</p>
+          <a href="#events" class="btn btn-primary">去看本周活动</a>
+        </div>
+        <div class="cta-panel">
+          <ul>
+            <li>发布一场活动，写清时间与人数上限</li>
+            <li>按城市、类别、时间快速筛选</li>
+            <li>报名后自动进入活动群同步行程</li>
+            <li>活动结束互评，口碑沉淀到主页</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>爱碰碰</h4>
+        <p>专注兴趣碰面的轻社交平台，让同城约伴变得具体、可信、轻松。带上兴趣出发，剩下的交给爱碰碰。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#events">同城活动</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#safety">安全与礼仪</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于爱碰碰</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>客服时间 9:00–22:00</li>
+          <li>反馈邮箱 hello@aipengpeng.example</li>
+          <li>城市合作与活动联盟</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱碰碰 · 兴趣社交与同城活动平台</span>
+      <span>爱碰碰，让每一次碰面都值得期待</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"爱碰碰",
+  "alternateName":"爱碰碰同城兴趣社交",
+  "url":"https://www.aipengpeng.example/",
+  "description":"爱碰碰是专注兴趣碰面的轻社交平台，提供同城活动、兴趣小组、线下约伴与安全提示。",
+  "foundingDate":"2021",
+  "areaServed":"中国",
+  "sameAs":["https://www.aipengpeng.example/events"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"爱碰碰",
+  "url":"https://www.aipengpeng.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.aipengpeng.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"爱碰碰和普通聊天软件里的约伴有什么不同？","acceptedAnswer":{"@type":"Answer","text":"爱碰碰把活动信息结构化，兴趣类别、城市、时间、人数上限和费用方式都有固定字段，活动结束后有双向评价。"}},
+    {"@type":"Question","name":"参加活动需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"平台浏览、搜索、收藏和报名均不额外收费，活动本身的场地费或材料费需由组织者在页面写明。"}},
+    {"@type":"Question","name":"如何避免遇到不靠谱的组织者？","acceptedAnswer":{"@type":"Answer","text":"查看组织者历史活动数、近三十天评价与响应速度，优先选择信息完整、集合地点具体的活动。"}},
+    {"@type":"Question","name":"临时有事去不了，怎么处理？","acceptedAnswer":{"@type":"Answer","text":"活动开始前两小时内可取消报名并释放名额，频繁无理由爽约会记录在评价里。"}},
+    {"@type":"Question","name":"爱碰碰支持哪些城市的活动？","acceptedAnswer":{"@type":"Answer","text":"目前覆盖320多个城市，活动较少时也可自行发起小规模碰面。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navMain = document.getElementById('navMain');
+  menuToggle.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMain.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var acts = Array.prototype.slice.call(document.querySelectorAll('.act'));
+  var filterInfo = document.getElementById('filterInfo');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    acts.forEach(function(act){
+      var cat = act.getAttribute('data-cat');
+      var title = (act.getAttribute('data-title') || '') + ' ' + act.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !currentKeyword || title.indexOf(currentKeyword) > -1;
+      var ok = matchCat && matchKw;
+      act.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterInfo.textContent = '共 ' + shown + ' 场活动';
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentKeyword = searchInput.value.trim();
+    if(currentKeyword){
+      document.getElementById('events').scrollIntoView({behavior:'smooth'});
+      showToast('正在筛选与“' + currentKeyword + '”相关的活动');
+    }else{
+      showToast('已显示全部活动');
+    }
+    applyFilter();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♥ ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏，将在活动开始前提醒你');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      var url = location.href.split('#')[0] + '#' + encodeURIComponent(text);
+      function done(){
+        btn.textContent = '已复制';
+        showToast('链接已复制，可分享给朋友');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠时同步折叠其他项 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        document.querySelectorAll('.faq-item').forEach(function(other){
+          if(other !== item) other.open = false;
+        });
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
